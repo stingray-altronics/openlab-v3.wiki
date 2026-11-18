@@ -1,18 +1,18 @@
-# OpenLab v3
+# IoT OpenLab LoRaWAN
 
-Guía práctica para UG56, AM102 y LT-22222-L. AU915, canales 8–15.
+## WireGuard en PC y teléfono
 
-1. [Jornada y objetivos](01-Jornada)
-2. [Kit de la empresa](02-Kit)
-3. [UG56: acceso, gestión Milesight y servidores de red](03-Gateway)
-4. [AM102, ThingsBoard, LT22222 y Datacake](04-Sensores-y-plataformas)
+![Configuración WireGuard en PC y teléfono](https://raw.githubusercontent.com/wiki/stingray-altronics/openlab-v3/assets/wireguard-pc-telefono.png)
 
-[Descargar el flujo AM102 → ThingsBoard](https://raw.githubusercontent.com/stingray-altronics/openlab-v3/main/flows/OpenLab-v3-AM102-uplinks.json)
+Utilizar un perfil individual por dispositivo. La configuración del UG56 se completa en el paso 2.
 
-El AM102 utiliza el NS local y LoRa Input; no requiere FlowFuse Dashboard. El LT22222 utiliza el NS y la plantilla de Datacake y sólo se practican sus relés.
+1. [Arquitectura](01-Arquitectura)
+2. [UG56](02-UG56)
+3. [Dispositivos](03-Dispositivos)
+4. [Gateway Datacake](04-Gateway-Datacake)
+5. [LT22222 Datacake](05-LT22222-Datacake)
+6. [NodeRED ThingsBoard](06-NodeRED-ThingsBoard)
 
-No se publican credenciales. Los marcadores USUARIO_LOCAL y CLAVE_LOCAL deben sustituirse por los de su propia instalación cuando corresponda. El flujo nativo no utiliza el broker local.
+[Descargar flujo genérico](https://raw.githubusercontent.com/stingray-altronics/openlab-v3/main/flows/OpenLab-v3-AM102-uplinks.json)
 
-Edición web basada en la guía OpenLab v3. Los formularios del documento impreso se representan como tablas de referencia. No introduzca claves ni datos privados al editar esta wiki pública.
-
-Código y documentación original bajo [MIT](https://github.com/stingray-altronics/openlab-v3/blob/main/LICENSE). Marcas y capturas de terceros pertenecen a sus titulares.
+La guía de recuperación 3.1 se retiró; seguir esta secuencia de OpenLab v3. No publicar claves ni tokens.

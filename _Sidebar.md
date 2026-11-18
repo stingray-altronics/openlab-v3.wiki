@@ -1,6 +1,8 @@
-[Inicio](Home)
+[Inicio y WireGuard PC/teléfono](Home)
 
-- [Jornada](01-Jornada)
-- [Kit](02-Kit)
-- [Gateway](03-Gateway)
-- [Sensores y plataformas](04-Sensores-y-plataformas)
+1. [Arquitectura](01-Arquitectura)
+2. [UG56](02-UG56)
+3. [Dispositivos](03-Dispositivos)
+4. [Gateway Datacake](04-Gateway-Datacake)
+5. [LT22222 Datacake](05-LT22222-Datacake)
+6. [NodeRED ThingsBoard](06-NodeRED-ThingsBoard)
